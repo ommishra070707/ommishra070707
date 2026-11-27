@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Om Mishra 👋
 
-<!--
-**ommishra070707/ommishra070707** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 BBA Student | Aspiring Business Leader
 
-Here are some ideas to get you started:
+I'm a BBA student from Delhi, building my career in Business Administration. I'm passionate about Business Strategy, Marketing, and Finance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💡 What I'm Learning
+
+- 📊 Business Management & Organisational Behaviour
+- 📈 Marketing & Consumer Behaviour
+- 💰 Finance & Accounting Fundamentals
+- 💻 MS Excel, PowerPoint & Business Analytics
+- 🗣️ Communication & Leadership Skills
+
+### 🎯 My Goals
+
+- To understand business and management at a practical level
+- To gain experience through internships and live projects
+- To build my own startup / business in the future
+
+### 📫 Let's Connect
+
+- LinkedIn:
+
+[https://www.linkedin.com/in/om-mishra]
+
+- Email: [mishraom070707@gmail.com]
+
+> "Business is not just about profit, it's about creating value."
